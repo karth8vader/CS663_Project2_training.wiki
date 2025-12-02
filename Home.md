@@ -154,3 +154,6 @@ def knee_angle(hip, knee, ankle):
 • Exercise statistics (Reps, Accuracy %, Average Form Score).
 • “Save Session” and “Try Again” buttons.
 ![unnamed](https://github.com/user-attachments/assets/90a03125-edd9-4875-bd9b-dc99c7b2102b)
+
+####Android Application
+Github link - https://github.com/praveenbhandari/Computer-vision-Project_2
