@@ -139,21 +139,21 @@ def knee_angle(hip, knee, ankle):
 ---
 ## 📱 Section : GUI Interface
 
-####Interface 1: Main Camera View
+#### Interface 1: Main Camera View
 - Live video feed with detected skeleton overlay.
 - “Start Exercise” button.
 - Option toggles for Audio Feedback and Workout Type (Squat, Lunge, Stretch).
 <img width="1024" height="1536" alt="ChatGPT Image Oct 14, 2025 at 05_01_48 PM" src="https://github.com/user-attachments/assets/51a039ca-60f4-4132-8d5c-b034589eddf0" />
 
-####Interface 2: Feedback View
+#### Interface 2: Feedback View
 - Real-time colored joint lines (green = correct, red = incorrect).
 - Pop-up hints (“Straighten your spine”).
 ![unnamed-2](https://github.com/user-attachments/assets/19f47eb6-7e2e-4def-b0b7-50bb53f63e1b)
 
-####Interface 3: Summary Screen
+#### Interface 3: Summary Screen
 • Exercise statistics (Reps, Accuracy %, Average Form Score).
 • “Save Session” and “Try Again” buttons.
 ![unnamed](https://github.com/user-attachments/assets/90a03125-edd9-4875-bd9b-dc99c7b2102b)
 
-####Android Application
+#### Android Application code
 Github link - https://github.com/praveenbhandari/Computer-vision-Project_2
